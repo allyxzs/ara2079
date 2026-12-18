@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340"><rect width="900" height="340" fill="#0a0c14"/><text x="30" y="36" fill="#818cf8" font-family="sans-serif" font-size="21" font-weight="bold">Specific strength, MJ/kg (MYuri scale) — the honest gap</text>
+<text x="30" y="70" fill="#e5e7eb" font-family="sans-serif" font-size="16">steel</text><rect x="250" y="52" width="3" height="26" rx="8" fill="#818cf8"/><text x="262" y="70" fill="#a5b4fc" font-family="sans-serif" font-size="15">0.13</text>
+<text x="30" y="122" fill="#e5e7eb" font-family="sans-serif" font-size="16">kevlar</text><rect x="250" y="104" width="15" height="26" rx="8" fill="#818cf8"/><text x="277" y="122" fill="#a5b4fc" font-family="sans-serif" font-size="15">2.50</text>
+<text x="30" y="174" fill="#e5e7eb" font-family="sans-serif" font-size="16">carbon fiber</text><rect x="250" y="156" width="21" height="26" rx="8" fill="#818cf8"/><text x="283" y="174" fill="#a5b4fc" font-family="sans-serif" font-size="15">3.50</text>
+<text x="30" y="226" fill="#e5e7eb" font-family="sans-serif" font-size="16">nanotube (theory)</text><rect x="250" y="208" width="375" height="26" rx="8" fill="#818cf8"/><text x="637" y="226" fill="#a5b4fc" font-family="sans-serif" font-size="15">60.00</text>
+<text x="30" y="278" fill="#e5e7eb" font-family="sans-serif" font-size="16">required x1.5 safety</text><rect x="250" y="260" width="497" height="26" rx="8" fill="#818cf8"/><text x="759" y="278" fill="#a5b4fc" font-family="sans-serif" font-size="15">79.60</text>
+</svg>

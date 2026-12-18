@@ -1,0 +1,7 @@
+{
+  "payloadKg": 1000,
+  "climberSpeedKmh": 200,
+  "materialSpecificStrength": 60,
+  "safetyFactor": 1.5,
+  "material": "carbon-nanotube (theoretical)"
+}
